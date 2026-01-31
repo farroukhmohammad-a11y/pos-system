@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أنت غير متصل بالإنترنت</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 40px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #666;
+            margin-bottom: 20px;
+        }
+        p {
+            color: #777;
+            margin-bottom: 30px;
+        }
+        .btn {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>⚠️ أنت غير متصل بالإنترنت</h1>
+        <p>يمكنك الاستمرار في استخدام نظام نقاط البيع دون إنترنت. سيتم مزامنة جميع العمليات عند عودة الاتصال.</p>
+        <button class="btn" onclick="window.location.reload()">إعادة المحاولة</button>
+    </div>
+</body>
+</html>
